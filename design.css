@@ -1,0 +1,51 @@
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgb(246, 173, 192) !important;
+}
+
+.navbar .nav-link {
+    color: #fff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #af1f4f !important;
+    text-decoration: underline;
+}
+
+.navbar-brand {
+    color: #af1f4f !important;
+    font-weight: bold;
+}
+
+/* Profile picture */
+.profile-pic {
+    max-width: 250px;
+    border-radius: 50%;
+}
+
+/* Section Titles */
+#home h1,
+#aboutme h1,
+#skills h1,
+#projects h1,
+#contact h1 {
+    color: #af1f4f;
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    border: 2px solid #af1f4f;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
